@@ -1,4 +1,4 @@
-Kiến trúc Server
+# Kiến trúc Server
 
 ```
                                      ╭───────────────────Server─────────────────────╮          
@@ -47,7 +47,8 @@ Kiến trúc Server
                                      ╰───────────────────Crawler────────────────────╯          
 ```
 
-Kiến trúc Ứng dụng UI:
+# Kiến trúc Ứng dụng UI:
+
 ```
         ╭─────────────────UI Application────────────────╮
         │                                               │
@@ -71,7 +72,10 @@ Kiến trúc Ứng dụng UI:
         ╰───────────────────────────────────────────────╯
 ```
 
+# Shared
+
 Để tạo chuẩn liên lạc giữa Server và Client, chúng tôi định nghĩa các object được sử dụng trong quá trình giao tiếp:
+
 ```
 ╔ ═ ═ ═ ═ ═ ═ ═ ═ ═ ═Shared Objects ═ ═ ═ ═ ╗
                                              
